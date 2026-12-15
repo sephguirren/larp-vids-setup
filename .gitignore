@@ -1,0 +1,24 @@
+# Generated media and intermediates
+output/**
+!output/.gitkeep
+
+# TTS line cache (hash-addressed audio — regenerable, safe to drop)
+cache/tts/
+
+# Backup archives
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp working dirs
+.tmp_test/
+_tmp/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+.env

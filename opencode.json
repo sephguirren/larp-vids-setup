@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "references": {
+    "crew": {
+      "path": ".opencode/references",
+      "description": "Larp-Vid art style, directing, pipeline, and troubleshooting notes. Use when planning, voicing, rendering, or debugging a story part."
+    }
+  },
+  "permission": {
+    "read": {
+      "*": "allow",
+      "**/.env": "deny"
+    },
+    "bash": {
+      "*": "ask",
+      "python *": "allow",
+      "py *": "allow",
+      "ffmpeg *": "allow",
+      "ffprobe *": "allow",
+      "git *": "allow",
+      "where.exe *": "allow",
+      "powershell *": "allow"
+    }
+  }
+}

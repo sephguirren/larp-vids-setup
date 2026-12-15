@@ -1,0 +1,11 @@
+# 2D Tagalog drama pipeline — all local, no Blender, no GPU.
+#
+# edge-tts needs internet (the two fil-PH voices are Microsoft's hosted ones).
+edge-tts>=7.0
+numpy>=1.26
+pillow>=10.0
+
+# Optional: faster antialiased vector drawing. Without it the renderer falls
+# back to Pillow with 2x supersampling (which is what runs on Python 3.14,
+# where skia-python has no wheels yet).
+skia-python>=87.0 ; python_version < "3.14"

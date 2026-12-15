@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(python:*)",
+      "Shell(py:*)",
+      "Shell(ffmpeg:*)",
+      "Shell(ffprobe:*)",
+      "Shell(git:*)",
+      "Shell(where.exe:*)",
+      "powershell"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
